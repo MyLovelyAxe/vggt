@@ -5,3 +5,7 @@ Pillow
 huggingface_hub
 einops
 safetensors
+gradio==5.20.0
+gradio-client==1.7.2
+pydantic==2.10.6
+pydantic-core==2.27.2 
